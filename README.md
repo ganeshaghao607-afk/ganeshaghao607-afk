@@ -1,53 +1,86 @@
 
-<h1 align="center">Hi 👋, I'm Ganesh</h1>
-<h3 align="center">BTech Computer Engineering Student | Aspiring Software Engineer</h3>
+<div align="center">
 
-<p align="center">
-  Learning, Building and Growing Every Day 🚀
+# Hey there! 👋 I'm Ganesh
+
+### 💻 Aspiring Software Engineer | BTech Computer Engineering
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=First+Year+Engineering+Student;Currently+Learning+C%2B%2B;Exploring+Software+Engineering;Learning+%7C+Building+%7C+Growing" alt="Typing SVG" />
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=ganeshaghao607-afk&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
 </p>
+
+</div>
 
 ---
 
-## 🙋‍♂️ About Me
+## 👨‍💻 About Me
 
 - 🎓 First Year BTech Computer Engineering Student
-- 💻 Interested in Software Engineering
-- 🌱 Currently Learning C++
-- 🔍 Exploring Data Structures and Algorithms
-- 🚀 Interested in Open Source and Hackathons
+- 💡 Interested in Software Engineering
+- 🌱 Currently learning C++
+- 🧠 Exploring Programming and Problem Solving
+- 🚀 Interested in Hackathons and Open Source
 - 🎯 Working towards becoming a Software Engineer
 
 ---
 
-## 🛠️ Technologies I'm Learning
+## 🛠️ Tech Stack
+
+**Currently Learning**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp" />
+  <img src="https://skillicons.dev/icons?i=cpp" alt="C++"/>
+</p>
+
+**Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools"/>
 </p>
 
 ---
 
-## 📚 2027 Goals
+## 📈 My Learning Journey
 
-- [ ] Learn C++ Programming
-- [ ] Learn Data Structures and Algorithms
-- [ ] Build my first 5 projects
+- [ ] Build strong C++ fundamentals
+- [ ] Learn Object-Oriented Programming
+- [ ] Start Data Structures and Algorithms
+- [ ] Build my first 5 coding projects
 - [ ] Participate in Hackathons
 - [ ] Explore Open Source Contributions
-- [ ] Build a strong GitHub portfolio
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ganeshaghao607-afk&show_icons=true&theme=tokyonight" />
-</p>
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ganeshaghao607-afk&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganeshaghao607-afk&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-<p align="center">
-  <b>Consistency beats perfection. Keep Building! 🚀</b>
-</p>
+## 🔥 Contribution Streak
 
+<div align="center">
 
+<img src="https://streak-stats.demolab.com?user=ganeshaghao607-afk&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🎯 My Philosophy
+
+<div align="center">
+
+### "Code. Learn. Build. Repeat."
+
+**Consistency beats perfection. 🚀**
+
+</div>
